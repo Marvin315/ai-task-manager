@@ -1,0 +1,21 @@
+# Credenciais
+.env
+.env.*
+
+# Permitir o arquivo de exemplo
+!.env.exemplo
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Arquivos locais
+.DS_Store
+Thumbs.db
+
+# Arquivos locais do Google ADK
+.adk/
