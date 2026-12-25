@@ -40,3 +40,15 @@ Agente de Inteligência Artificial desenvolvido em Python com **Google ADK e Gem
 ## Autor
 
 Projeto desenvolvido como parte dos estudos práticos de Agentes de Inteligência Artificial na DIO.s
+
+
+## Créditos e origem
+
+Projeto desenvolvido como parte de um desafio prático da
+[Digital Innovation One (DIO)](https://www.dio.me/).
+
+O desenvolvimento partiu do repositório-base disponibilizado pela DIO:
+https://github.com/digitalinnovationone/agent-carbon-footprint
+
+Foram realizadas adaptações e implementações próprias, incluindo
+as funcionalidades de gerenciamento de tarefas integradas ao Trello.
